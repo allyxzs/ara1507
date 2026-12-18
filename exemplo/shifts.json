@@ -1,0 +1,9 @@
+{
+  "monthlySalary": 4400,
+  "monthlyHours": 220,
+  "overtime50Hours": 16,
+  "overtime100Hours": 6,
+  "nightHours": 20,
+  "sundayHours": 8,
+  "referenceDate": "2026-12-18"
+}
